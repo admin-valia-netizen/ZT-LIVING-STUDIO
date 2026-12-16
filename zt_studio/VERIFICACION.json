@@ -1,0 +1,18 @@
+{
+  "orden": "Integrar el motor local de Blender en Studio para importar imagen, generar sólido 3D y animarlo.",
+  "rama": "zt-studio-importacion-3d",
+  "alcance": "Conversión de silueta texturizada con volumen estimado y animación corporal. Sin reconstrucción de partes ocultas ni rig facial automático.",
+  "pruebas": {
+    "api_motor": "Correcta con clave de fa",
+    "glb": "Cabecera, malla, imagen y animación verificadas",
+    "blend": "Generado por el motor compilado",
+    "proyectos": "Guardado y listado verificados",
+    "origen": "Solicitud externa rechazada",
+    "paquete": "Motor y API probados desde la copia distribuible",
+    "interfaz_visual": "Sin verificación visual automatizada en navegador local"
+  },
+  "paquete": "ZT_LIVING_STUDIO_LOCAL_LINUX_X64_V1.tar.gz",
+  "sha256": "5f6e037ff31d06bb5f2278382070375dd29e7bfaa55debe625f82137f1797a09",
+  "plataforma": "Linux x86_64",
+  "coste": "Sin servicios de pago"
+}
