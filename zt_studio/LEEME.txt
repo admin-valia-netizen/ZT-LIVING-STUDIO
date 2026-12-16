@@ -1,0 +1,39 @@
+ZT LIVING STUDIO · Importación local 2D a 3D
+
+Studio abre una interfaz local en el navegador y ejecuta el motor Blender
+compilado del proyecto ZT-LIVING-STUDIO. El usuario trabaja desde la interfaz.
+El motor se ejecuta como proceso interno separado y no requiere conexión a internet.
+
+Inicio en Linux x86_64
+1. Extraer el paquete completo.
+2. Ejecutar ZT-LIVING-STUDIO/zt_studio/iniciar.sh.
+3. Abrir en el navegador http://127.0.0.1:8765.
+4. Pulsar Probar clave de fa o importar un PNG. Generar y girar la escena.
+5. Guardar GLB o BLEND desde la interfaz.
+
+Los proyectos quedan en ~/.zt-living-studio/proyectos. Se pueden reabrir desde
+la lista de proyectos. ZT_PROJECTS cambia esa carpeta, ZT_PORT cambia el puerto
+y ZT_BLENDER permite indicar otra instalación compatible del motor.
+
+Alcance de esta versión
+La conversión genera un sólido redondeado a partir de la silueta y aplica la
+imagen como textura. La cara posterior usa la misma imagen. La profundidad
+se estima a partir de la silueta. No se recupera geometría oculta.
+Para imágenes opacas se puede retirar un fondo uniforme por color de borde.
+La animación de vista utiliza NubecitaCore de ZT. El GLB y BLEND incluyen
+una animación básica de transformación del cuerpo. No se infieren ojos,
+articulaciones ni expresiones faciales automáticamente de una imagen plana.
+
+Plataforma
+El motor incluido está compilado para Linux x86_64. No se ejecuta directamente
+en Android, iOS, Windows o macOS. El navegador y el motor deben estar en el
+mismo equipo para esta configuración. No hay servicio externo ni pagos.
+
+Base y licencia
+El motor deriva de Blender, GPL-3.0. Se conservan las licencias en
+zt-studio-install/license. Fuente y herramientas en el repositorio
+https://github.com/admin-valia-netizen/ZT-LIVING-STUDIO
+Base de compilación Blender 91e1866cf91a54603a5ae8decce693624606633e.
+Configuración: CMake, Ninja, Release, blender_lite, WITH_HEADLESS=ON,
+WITH_OPENVDB=ON, WITH_NANOVDB=OFF. Consulte la documentación de compilación
+incluida en el código fuente. La capa zt_studio contiene la integración ZT.

@@ -1,0 +1,11 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ZT LIVING STUDIO</title><link rel="stylesheet" href="/estilo.css"></head>
+<body><main><header><small>ZT SOLUCIONES IT</small><h1>ZT LIVING STUDIO</h1><p>Modelado y animación local</p></header>
+<section><h2>Importar imagen</h2><label>Imagen PNG · hasta 20 MB<input id="file" type="file" accept="image/png"></label>
+<label>Fondo<select id="mode"><option value="auto">Detectar transparencia o fondo uniforme</option><option value="alfa">Usar transparencia</option><option value="fondo">Retirar fondo uniforme</option></select></label>
+<button id="generate">Generar personaje 3D</button><button id="demo">Probar clave de fa</button><p id="status" role="status">Comprobando motor…</p></section>
+<section><h2>Escena</h2><canvas id="scene" aria-label="Vista tridimensional del personaje"></canvas><p>Arrastra para girar. Usa la rueda para acercar.</p>
+<label>Movimiento<select id="motion"><option value="auto">Autónomo</option><option value="reposo">Reposo</option><option value="finalizacion">Salto</option><option value="investigando">Curiosidad</option></select></label>
+<button id="pause">Pausar</button><button id="reset">Centrar vista</button>
+<label>Proyectos guardados<select id="projects"><option value="">Seleccionar proyecto</option></select></label><nav><a id="glb" hidden>Guardar GLB</a><a id="blend" hidden>Guardar BLEND</a></nav></section>
+<p class="note">La conversión crea un sólido a partir de la silueta. Las partes ocultas no se reconstruyen a partir de una sola imagen. La animación inicial mueve el personaje completo.</p></main>
+<script src="/nubecita.js"></script><script src="/visor.js"></script><script src="/app.js"></script></body></html>
